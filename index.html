@@ -1,0 +1,63 @@
+Sure! Below is a minimal, single-page web app that fulfills the requirements of displaying a "Hello World" message with a blue button. 
+
+You can simply copy and paste the following code into a file named `index.html`.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World App</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        #hello-message {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            color: white;
+            background-color: blue;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="app">
+        <div id="hello-message" style="display: none;">Hello, World!</div>
+        <button id="hello-button">Click Me!</button>
+    </div>
+
+    <script>
+        document.getElementById('hello-button').addEventListener('click', function() {
+            document.getElementById('hello-message').style.display = 'block';
+        });
+    </script>
+    
+</body>
+</html>
+```
+
+### Explanation:
+- **HTML Structure**: The HTML consists of a `<div>` for the message and a button to trigger the display of the message.
+- **Inline CSS**: CSS is included within the `<style>` tag. It styles the body for centering content and gives a blue theme to the button.
+- **Inline JavaScript**: JavaScript is included within the `<script>` tag. It handles the button click event to show the "Hello, World!" message when clicked.
+- **Clean and Minimal**: The code is kept straightforward and easy to read, making it suitable for beginners and for example purposes. 
+
+You can open this `index.html` file in any web browser and test the functionality of the button. Enjoy coding!
